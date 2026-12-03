@@ -1,0 +1,4 @@
+.ctf_estado.json
+SELLO.txt
+__pycache__/
+*.py[cod]

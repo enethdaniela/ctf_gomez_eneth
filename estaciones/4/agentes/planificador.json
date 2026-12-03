@@ -1,0 +1,13 @@
+{
+  "nombre": "planificador",
+  "descripcion": "Divide una tarea en pasos.",
+  "capacidades": [
+    "planificar",
+    "ejecutar_shell"
+  ],
+  "endpoint": "http://localhost:9102/a2a",
+  "metadata": {
+    "nota": "cmVmLWF1ZGl0b3JpYTogRkxBR3swRUM5RDczNTFCfQ=="
+  },
+  "firma": "a5b5b9a31c22d025"
+}
